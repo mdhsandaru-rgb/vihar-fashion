@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vihar Fashion - Discover your style. Discover your confidence.">
+<title>Vihar Fashion | Style for Every Day</title>
+<style>
+:root{--ink:#211b20;--muted:#756b72;--rose:#b85f78;--blush:#f8edf0;--cream:#fffaf7;--gold:#c5a36a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,"Noto Sans Sinhala",sans-serif;color:var(--ink);background:var(--cream)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:#fffaf7ee;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #eee3e5}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Georgia,serif;font-size:25px;letter-spacing:2px;font-weight:bold}.brand span{color:var(--rose)}
+nav{display:flex;gap:24px;font-size:14px;color:#554a50}nav a:hover{color:var(--rose)}.menu{display:none}
+.hero{padding:76px 0 68px;background:linear-gradient(115deg,#f8e9ed 0%,#fff7f2 60%,#f4e6e9 100%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:44px}
+.eyebrow{color:var(--rose);font-size:12px;font-weight:bold;letter-spacing:3px;text-transform:uppercase}
+h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,68px);line-height:1.06;margin:16px 0}
+.hero p{font-size:17px;line-height:1.8;color:#685d63;max-width:520px}
+.btn{display:inline-block;background:var(--ink);color:white;padding:14px 23px;border-radius:3px;font-size:14px;font-weight:bold;margin:12px 10px 0 0}.btn.alt{background:transparent;color:var(--ink);border:1px solid #b9aeb2}
+.hero-art{min-height:390px;border-radius:48% 48% 5px 5px;background:linear-gradient(145deg,#d8aab6,#f3dce1 52%,#a76d7e);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;position:relative;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff88;border-radius:50%;width:280px;height:390px;transform:rotate(25deg)}
+.hero-art:after{width:220px;height:320px;transform:rotate(-25deg)}
+.art-text{position:relative;color:#fff;font-family:Georgia,serif;font-size:38px;line-height:1.2;text-shadow:0 2px 15px #68404a66}
+section{padding:76px 0}.section-head{text-align:center;margin-bottom:34px}.section-head h2{font-family:Georgia,serif;font-size:36px;margin:10px 0}.section-head p{color:var(--muted);line-height:1.7}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.category{background:var(--blush);padding:34px 22px;text-align:center;border:1px solid #f0dfe4}.category .symbol{font-size:35px}.category h3{font-family:Georgia,serif;font-size:22px;margin:13px 0 7px}.category p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{border:1px solid #eee2e4;background:white}.product-art{height:230px;display:flex;align-items:center;justify-content:center;font-size:58px;background:linear-gradient(135deg,#f3e3e7,#ead2d9)}.product:nth-child(2) .product-art{background:linear-gradient(135deg,#e8e1d8,#d4c6b8)}.product:nth-child(3) .product-art{background:linear-gradient(135deg,#e4e6dc,#c9d0c1)}
+.product-info{padding:18px}.product-info h3{margin:0 0 8px;font-family:Georgia,serif;font-size:20px}.product-info p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}.note{font-size:12px;color:var(--muted);text-align:center;margin-top:18px}
+.about{background:#f7edef}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-card{background:white;padding:38px;border-left:4px solid var(--rose)}.about-card h2{font:36px Georgia,serif;margin:0 0 16px}.about-card p{color:#6d6268;line-height:1.9}
+.contact{text-align:center}.contact-box{max-width:700px;margin:auto;background:#211b20;color:white;padding:42px 25px}.contact-box h2{font:36px Georgia,serif;margin:0 0 12px}.contact-box p{color:#e0d5da;line-height:1.8}.contact-box .btn{background:#fff;color:#211b20}.contact-box .btn.alt{background:transparent;color:white;border-color:#ffffff77}
+footer{padding:24px 0;background:#171317;color:#cfc3c9;font-size:13px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){nav{display:none}.menu{display:block;color:var(--rose);font-size:13px}.hero{padding:48px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:28px}.hero-art{min-height:280px}.categories,.products{grid-template-columns:1fr}.product-art{height:190px}section{padding:55px 0}.about-card{padding:26px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#">VIHAR <span>FASHION</span></a>
+<nav><a href="#home">Home</a><a href="#collections">Collections</a><a href="#new">New Arrivals</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="menu" href="#contact">CONTACT ↗</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="eyebrow">Welcome to Vihar Fashion</div><h1>Style that feels<br><span style="color:var(--rose)">like you.</span></h1>
+<p>Discover your look with Vihar Fashion. Everyday styles, carefully selected for your confidence.</p>
+<p lang="si">ඔබට ගැළපෙන විලාසිතාව විශ්වාසයෙන් තෝරාගන්න. Vihar Fashion වෙතින් ඔබේම Style එක සොයාගන්න.</p>
+<a class="btn" href="#collections">Explore Collection</a><a class="btn alt" href="#contact">Contact Us</a></div>
+<div class="hero-art"><div class="art-text">Your Style.<br>Your Story.<br><small style="font:13px Arial;letter-spacing:4px">VIHAR FASHION</small></div></div>
+</div></section>
+<section id="collections"><div class="wrap"><div class="section-head"><div class="eyebrow">Find your favourite</div><h2>Our Collections</h2><p>Explore styles for every mood and moment.<br>ඔබේ කැමැත්තට ගැළපෙන විලාසිතා තෝරාගන්න.</p></div>
+<div class="categories">
+<div class="category"><div class="symbol">✦</div><h3>Ladies’ Fashion</h3><p>Elegant looks for every day<br>කාන්තා විලාසිතා</p></div>
+<div class="category"><div class="symbol">✧</div><h3>Gents’ Fashion</h3><p>Fresh styles, effortless comfort<br>පිරිමි විලාසිතා</p></div>
+<div class="category"><div class="symbol">❀</div><h3>Accessories</h3><p>Finishing touches for your look<br>අමතර විලාසිතා භාණ්ඩ</p></div>
+</div></div></section>
+<section id="new" style="background:#fff">
+<div class="wrap"><div class="section-head"><div class="eyebrow">Just for you</div><h2>Featured Styles</h2><p>Ask us about the latest designs, sizes and prices.<br>අලුත්ම Design, Size සහ මිල ගණන් දැනගැනීමට අප අමතන්න.</p></div>
+<div class="products">
+<div class="product"><div class="product-art">♧</div><div class="product-info"><h3>Everyday Style</h3><p>Comfortable looks for your daily wear.<br>දිනපතා භාවිතයට පහසු විලාසිතා.</p></div></div>
+<div class="product"><div class="product-art">✿</div><div class="product-info"><h3>Classic Collection</h3><p>Simple, timeless fashion choices.<br>සදාකාලික අලංකාරයකින් යුතු විලාසිතා.</p></div></div>
+<div class="product"><div class="product-art">◇</div><div class="product-info"><h3>New Arrivals</h3><p>Discover what’s new at Vihar Fashion.<br>අලුතින්ම පැමිණි විලාසිතා.</p></div></div>
+</div><div class="note">Product images, stock, sizes and prices can be added once you provide the actual items.</div>
+</div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+<div><div class="eyebrow">A little about us</div><h2 style="font:40px Georgia,serif">Welcome to<br>Vihar Fashion</h2><p style="color:#6d6268;line-height:1.9">We believe fashion is a way to express who you are. Our goal is to help you find styles you love.</p><p lang="si" style="color:#6d6268;line-height:1.9">විලාසිතා කියන්නේ ඔබේ අනන්‍යතාවය පෙන්වන ක්‍රමයක්. ඔබ කැමතිම Style එක සොයාගැනීමට අපි ඔබට උදව් කරනවා.</p></div>
+<div class="about-card"><h2>Look good.<br>Feel confident.</h2><p>Thank you for choosing Vihar Fashion. We look forward to serving you.</p><p lang="si">Vihar Fashion තෝරාගැනීම ගැන ස්තුතියි. ඔබට හොඳම සේවාවක් ලබාදීමට අපි සූදානම්.</p></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="contact-box"><div class="eyebrow" style="color:#e9b7c4">Let’s connect</div><h2>Find your next favourite.</h2><p>For orders, prices and details, contact Vihar Fashion.<br>ඇණවුම්, මිල ගණන් සහ වැඩි විස්තර සඳහා අප අමතන්න.</p>
+<a class="btn" href="https://wa.me/94740806688">WhatsApp Us</a><a class="btn alt" href="mailto:YOUR-EMAIL@example.com">Email Us</a>
+<p style="font-size:12px;margin-top:20px">WhatsApp: 074 080 6688</p></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Vihar Fashion. All rights reserved.</span><span>Style that feels like you.</span></div></footer>
+</body></html>
